@@ -1,5 +1,3 @@
-# FAQ
-
 Q: What is a "turn" in this game?
 A: A turn represents one blackjack hand (player decisions + dealer resolution).
 
