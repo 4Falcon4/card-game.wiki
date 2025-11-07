@@ -1,5 +1,3 @@
-# Card Effects — Catalogue
-
 Rarity legend
 - c = Common
 - u = Uncommon
