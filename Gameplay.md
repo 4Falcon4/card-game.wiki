@@ -81,10 +81,4 @@ Tips
 - Consider how temporary items and permanent upgrades interact with draw selection and protection costs.
 
 Known issues / WIP
-- Back Alley Shop currently may not credit the correct chips earned at run end — shop flow and accounting are being fixed (WIP).
-- UI: confirmation steps (selecting and confirming draw choice) are important to prevent accidental picks — ensure you confirm before committing selections.
-
-If you'd like, I can:
-- Add a small visual diagram for the Deal flow and Split resolution,
-- Draft a dedicated "Card Backs & Rarities" page with every current back listed (design, positive/negative ability, rarity), or
-- Push this updated Gameplay page to the wiki for you.
+- Back Alley Shop currently may not credit the correct chips earned at run end — shop flow and accounting are being fixed (WIP)
