@@ -1,5 +1,3 @@
-# Roguelike Mechanics & Progression
-
 Run structure
 - A run consists of a sequence of hands. You earn currency and temporary items during a run.
 - Every 3 turns you must pay protection or risk being thrown out.
