@@ -1,5 +1,3 @@
-# Back Alley Shop
-
 When you are thrown out of the casino (fail to pay protection or run out of chips), you are taken to the Back Alley Shop. The shop is the primary hub for meta-progression and upgrades that persist between runs.
 
 How it works
