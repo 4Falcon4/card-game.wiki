@@ -1,10 +1,10 @@
 Use this template when adding or editing card backs in the Card Effects catalogue. Copy the template into a new wiki page or append entries to the Card Effects page.
 
----
+\-\-\-\
 Name: <Card Name>  
 Rarity: Common / Uncommon / Rare / Legendary  
-Progress: ✅ / 🚧 / 📋 / ❌
----
+Progress: ✅ / 🚧 / 📋 / ❌\
+\-\-\-
 
 Positive effect
 - Description of the positive effect.
