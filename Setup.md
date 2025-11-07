@@ -1,5 +1,3 @@
-# Setup
-
 Starting a new run
 1. Choose a difficulty (affects dealer rules, number of decks, and shop prices). (WIP)
 2. Set starting bankroll (default value = 1000). (WIP; currently only 1000) 
