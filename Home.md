@@ -15,7 +15,7 @@ Quick links
 - [[Roguelike Mechanics]]
 - [[Back Alley Shop]]
 - [[Card Effects]]
-- [[Card Reference]]
+- [[Card Index]]
 - [[FAQ]]
 - [[Changelog]]
 
