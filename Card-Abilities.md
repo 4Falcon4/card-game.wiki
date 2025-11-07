@@ -1,15 +1,15 @@
 # Card Effects Reference
 
 ## Rarity Legend
-- **c** = common
-- **u** = uncommon
-- **r** = rare
-- **L** = legendary
+- **c** = [common](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#common-cards)
+- **u** = [uncommon](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#uncommon-cards)
+- **r** = [rare](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#rare-cards)
+- **L** = [legendary](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#legendary-cards)
 
 ## Progress Legend
 - ✅ = Completed : 0
-- 🚧 = Work In Progress : 7
-- 📋 = To-Do : 1
+- 🚧 = [Work In Progress](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#work-in-progress) : 7
+- 📋 = [To-Do](https://github.com/4Falcon4/card-game/wiki/Card-Abilities/#to-do) : 1
 - ❌ = Not Started : 40
 
 ---
