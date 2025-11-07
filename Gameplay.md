@@ -1,5 +1,3 @@
-# Gameplay
-
 Overview
 This is a single‑player roguelike blackjack game: you (the Player) face the Dealer in repeated runs. Each run consists of many blackjack hands (turns). You earn chips, buy upgrades at the Back Alley Shop between runs, and attempt to survive/take advantage of meta-progression.
 
