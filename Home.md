@@ -1,4 +1,4 @@
-Welcome to the official wiki for the Card Game by 4Falcon4.
+Welcome to the official wiki for the Card Game!
 
 This project is a single-player roguelike twist on blackjack: you (the Player) face the Dealer in a sequence of runs. Between runs you can buy permanent and temporary upgrades at the Back Alley Shop to improve your odds in future runs.
 
