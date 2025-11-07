@@ -12,10 +12,6 @@ Progress legend
 - 📋 = To-Do
 - ❌ = Not Started
 
-Notes
-- Each entry lists Name (rarity) — Positive / Negative, and a one-line behavior note.
-- These entries were migrated from the earlier card_effects.md and lightly edited for clarity.
-
 Common (c)
 - Alchemy (c) 🚧  
   - Positive: Gain money equal to floor(hand value / 2) when standing.  
