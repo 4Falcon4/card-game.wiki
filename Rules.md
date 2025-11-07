@@ -1,5 +1,3 @@
-# Rules
-
 Core blackjack rules (base)
 - The game follows blackjack fundamentals unless overridden by a card/upgrade:
   - Player aims to get a hand total closer to 21 than the Dealer without exceeding 21.
