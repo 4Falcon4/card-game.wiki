@@ -18,6 +18,5 @@ Quick links
 - [[Card Reference]]
 - [[FAQ]]
 - [[Changelog]]
-- [[Contribute]]
 
 If you are a developer or contributor, see [[Contribute]] for repo, build, and asset guidelines.
