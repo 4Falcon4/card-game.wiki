@@ -1,28 +1,25 @@
+# Card Game (Roguelike Blackjack)
+
 Welcome to the official wiki for the Card Game by 4Falcon4.
 
-This wiki is organized as a game reference: quick start, rules, components, abilities, card reference, and developer/contributor notes.
+This project is a single-player roguelike twist on blackjack: you (the Player) face the Dealer in a sequence of runs. Between runs you can buy permanent and temporary upgrades at the Back Alley Shop to improve your odds in future runs.
+
+Main features
+- Single-player roguelike: runs with meta-progression and permanent upgrades.
+- Blackjack base rules with roguelike modifiers, abilities, and items.
+- Casino pressure mechanic: every 3 turns the Player must pay protection to avoid being thrown out.
+- Back Alley Shop: when thrown out, you may access the shop to spend earned currency on upgrades for the next run.
 
 Quick links
 - [[Gameplay]]
 - [[Rules]]
-- [[Components]]
 - [[Setup]]
+- [[Roguelike Mechanics]]
+- [[Back Alley Shop]]
 - [[Abilities]]
 - [[Card Reference]]
 - [[FAQ]]
 - [[Changelog]]
 - [[Contribute]]
 
-Short overview
-The Card Game is a strategic card game where players build decks, manage resources, and use unit and effect cards to outplay opponents. Players win by fulfilling victory conditions (see [[Rules]]).
-
-Getting started
-1. Read [[Setup]] to learn the starting layout.
-2. Play a learning game using the Starter Deck (see [[Components]]).
-3. Consult [[Abilities]] for details on special mechanics and status keywords.
-4. Use [[Card Reference]] when building decks.
-
 If you are a developer or contributor, see [[Contribute]] for repo, build, and asset guidelines.
-
-Latest changes
-See [[Changelog]] for release notes and major updates.
